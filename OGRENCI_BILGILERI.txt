@@ -7,10 +7,10 @@ Dersler   : Nesneye Dayalı Programlama + Görsel Programlama
 
 ÖĞRENCİLER
 1) Ad Soyad : Abdulsamet Atılgan
-   Numara   : 25075769
+   Numara   : 250757069
 
 2) Ad Soyad : Mehmet Akif
-   Numara   : 25075768
+   Numara   : 250757068
 
 3) Ad Soyad : İbrahim Kalafat
    Numara   : 250757105

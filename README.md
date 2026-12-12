@@ -7,8 +7,8 @@ Bilgisayar Programcılığı — **Nesneye Dayalı Programlama ve Görsel Progra
 
 | Ad Soyad | Numara |
 | --- | --- |
-| Abdulsamet Atılgan | 25075769 |
-| Mehmet Akif | 25075768 |
+| Abdulsamet Atılgan | 250757069 |
+| Mehmet Akif | 250757068 |
 | İbrahim Kalafat | 250757105 |
 
 > Aynı bilgiler `OGRENCI_BILGILERI.txt` dosyasında ve uygulamanın sol menüsünde yer alır.
