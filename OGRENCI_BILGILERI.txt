@@ -1,0 +1,29 @@
+BİLGİSAYAR PROGRAMCILIĞI
+NESNEYE DAYALI PROGRAMLAMA VE GÖRSEL PROGRAMLAMA DERSLERİ
+FİNAL PROJESİ - ÖĞRENCİ BİLGİLERİ
+
+Proje Adı : AutoRent - Araç Kiralama Sistemi
+Dersler   : Nesneye Dayalı Programlama + Görsel Programlama
+
+ÖĞRENCİLER
+1) Ad Soyad : Abdulsamet Atılgan
+   Numara   : ............   (doldurulacak)
+
+2) Ad Soyad : Mehmet Akif İbrahim Kalafat
+   Numara   : ............   (doldurulacak)
+
+KULLANILAN TEKNOLOJİLER
+- C# (WinForms, .NET 8)
+- SQL Server Express
+- Entity Framework Core 8 (Code First + Migration)
+- LINQ
+
+VERİTABANI TABLOLARI (4 tablo)
+- Kategoriler
+- Araclar      (Resim alanı: varbinary(max) - fotoğraf desteği)
+- Musteriler
+- Kiralamalar
+
+ÇALIŞTIRMA
+1. AracKiralamaSistemi.sln dosyasını Visual Studio ile açın.
+2. F5 tuşuna basın.
