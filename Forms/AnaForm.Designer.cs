@@ -163,7 +163,7 @@ partial class AnaForm
         lblAltBilgi.Name = "lblAltBilgi";
         lblAltBilgi.Size = new Size(120, 65);
         lblAltBilgi.TabIndex = 7;
-        lblAltBilgi.Text = "BYP219 • Final Projesi\r\nAbdulsamet Atılgan\r\nMehmet Akif İbrahim Kalafat";
+        lblAltBilgi.Text = "BYP219 • Final Projesi\r\nAbdulsamet Atılgan\r\nMehmet Akif\r\nİbrahim Kalafat";
         // 
         // pnlUst
         // 
